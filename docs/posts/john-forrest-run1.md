@@ -3,18 +3,13 @@ title: Run for free in John Forrest National Park
 date: 2026-12-26
 ---
 
-<div id="map" style="width:100%; height:600px;"></div>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
-<script src="https://r6.github.io/leaflet-gpx/leaflet-gpx.js"></script>
-
-<script>
-  const map = L.map('map').setView([51.505, -0.09], 3);
-  baseLayer.addTo(map);
-</script>
-
 | Distance | Elevation Gain |
 | -------- | -------------- |
 | 10km | 216 m |
+
+<figure class="wiki-img">
+  <img src="/public/images/john-forrest-run1-map.png" alt="">
+</figure>
 
 ## Background
 John Forrest National Park is a gorgeous area of semi-natural bushland which, like nearly all of Perth's immediate surroundings, has a history of logging and damage due to century-old infrastructure - in this case a railway. The park has a variety of bike and foot paths, including the 16km circular "Eagle View Walk" which our route takes only a nibble on.
