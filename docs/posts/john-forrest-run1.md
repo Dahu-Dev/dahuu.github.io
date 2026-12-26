@@ -3,6 +3,8 @@ title: Run for free in John Forrest National Park
 date: 2026-12-26
 ---
 
+# Run for free in John Forrest National Park
+
 | Distance | Elevation Gain |
 | -------- | -------------- |
 | 10km | 216 m |
@@ -16,7 +18,7 @@ John Forrest National Park is a gorgeous area of semi-natural bushland which, li
 
 Despite it's vast landscapes, and vast prosperity, Australia has unfortunately decided that entry by road to it's National Parks should be fee paying. A rather large portion of this income appears to be spent on making the picnic area beside the car park resemble as closely as it possibly can to a suburban park - along with free Gas BBQs and at least two steel and glass bridges. Why the individual is reasonably expected to pay for access to a vast commons of wilderness, but not for cooking up a lunch of a few snags and some bacon is rather bamboozling to me. While I greatly favour increasing accessibility, this should be in a way that enables and uplifts people to the level of good citizens of the common outdoors. Such as marked trails and bins. The degree of tarmac, steel and glass at the entry to John Forest patronises the public. A conserved, or post-industrial rejuvenated, wilderness aught not be as comfortable and altered from nature as the local park.
 
-Anyway...this is not to diminish the park, only to lead on to the point that our trail begins in a lay-by 100m before the fee-gate!
+Anyway...this is not to diminish the park, only to lead on to the point that our trail begins in a lay-by 100m before the fee-gate! And I recommend you do the same.
 
 ## The route
 
